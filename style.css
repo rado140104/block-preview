@@ -1,0 +1,75 @@
+ :root {
+  --yellow: hsl(47, 88%, 63%);
+  --white: hsl(0, 0%, 100%);
+  --gray-500: hsl(0, 0%, 42%);
+  --gray-950: hsl(0, 0%, 7%);
+}
+body {
+  background-color: var(--yellow);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+@media (max-width: 600px) {
+  body {
+    padding: 10px 20px;
+  }
+}
+.image {
+  width: 100%;
+  border-radius: 10px;
+}
+.learning {
+  margin-top: 20px;
+  font-family: 'Figtree', sans-serif;
+  font-weight: bold;
+  background-color: var(--yellow);
+  width: 70px;
+  padding: 5px;
+  padding-left: 10px;
+  border-radius: 2px;
+  font-size: 16px;
+
+}
+.date {
+  font-family: 'Figtree', sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  
+}
+.title {
+  font-family: 'Figtree', sans-serif;
+  font-weight: bold;
+  font-size: 28px;
+  width: 350px;
+}
+.description {
+  font-family: 'Figtree', sans-serif;
+  color: var(--gray-500);
+}
+.card {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  width: 350px;
+  height: 550px;
+  border: solid 1px black;
+  padding: 20px;
+  box-shadow: 6px 6px 1px rgba(0, 0, 0, 0.938);
+  border-radius: 10px;
+}
+.author {
+  display: flex;
+  align-items: center;
+  margin-top: auto;
+  object-fit: cover;
+}
+.name {
+  font-family: 'Figtree', sans-serif;
+  font-weight: bold;
+  font-size: 20px;
+  margin-left: 10px;
+}
